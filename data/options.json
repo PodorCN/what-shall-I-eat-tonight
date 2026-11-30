@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-30",
   "location": "Toronto, ON",
   "options": [
     {
@@ -13582,6 +13582,103 @@
         }
       ],
       "last_verified_at": "2026-11-28"
+    },
+    {
+      "id": "the-alpine-junction",
+      "code": "223",
+      "name": "The Alpine",
+      "name_zh": "The Alpine Junction 欧式餐酒馆",
+      "native_name": null,
+      "type": "restaurant",
+      "category": "meal",
+      "cuisine": "Other",
+      "price": 2,
+      "time": "medium",
+      "format": [
+        "dine-in",
+        "takeout"
+      ],
+      "dietary": [
+        "vegetarian"
+      ],
+      "mood": [
+        "comfort",
+        "group"
+      ],
+      "weather_fit": [
+        "any"
+      ],
+      "signature_dish": "Schnitzel sharing board; soft pretzel with dip; vegan black-bean burger",
+      "signature_dish_zh": "德式炸肉排分享拼盘；pretzel 碱水结配蘸酱；黑豆蘑菇纯素汉堡",
+      "description": "Junction European pub with schnitzel sharing boards, pretzels, vegan burgers and spinach-feta pierogies.",
+      "description_zh": "Junction 的欧式餐酒馆，荤素都有；有炸肉排分享拼盘、德式碱水结，以及纯素汉堡和菠菜奶酪饺子。",
+      "address": "2872 Dundas St W, Toronto, ON M6P 1Y8",
+      "hours_note": "Mon 5–11 PM; Tue–Wed 4 PM–midnight; Thu–Fri 4 PM–1 AM; Sat 11:30 AM–2 AM; Sun 11:30 AM–11 PM. Brunch Sat–Sun 11:30 AM–3 PM. Late closing times are the following day; confirm kitchen hours.",
+      "hours_note_zh": "周一 17:00–23:00；周二、三 16:00–午夜；周四、五 16:00–次日 01:00；周六 11:30–次日 02:00；周日 11:30–23:00。周末早午餐 11:30–15:00，厨房收餐时间需确认。",
+      "image_url": "assets/images/the-alpine-junction.webp",
+      "image_source_url": "https://www.thealpine.ca/images/foh-background.avif",
+      "maps_url": "https://maps.google.com/?q=The+Alpine+2872+Dundas+St+W+Toronto",
+      "source_url": "https://www.thealpine.ca/food/",
+      "source_platform": "Reddit",
+      "curation_source": "reddit",
+      "area": "Other",
+      "travel_mode": "drive",
+      "travel_time_min": 15,
+      "portion_size": "heavy",
+      "food_profile": [
+        "more-veggie",
+        "more-meat"
+      ],
+      "visit_count": 0,
+      "user_rating": null,
+      "unverified": [
+        "travel_time",
+        "prep_time"
+      ],
+      "highlights": [
+        "European-style Junction pub near Dundas and Keele",
+        "Sharing boards and pretzels, plus vegan burgers and potato pancakes"
+      ],
+      "highlights_zh": [
+        "Dundas 与 Keele 附近、Junction 社区的欧式餐酒馆",
+        "分享拼盘和碱水结，也有纯素汉堡、土豆饼选择"
+      ],
+      "review_notes_en": {
+        "summary": "Recent board and pretzel praise contrasts with consistency complaints; older independent discussions recommend the schnitzel.",
+        "must_try": "Pretzel with dip; green salad: recently praised\nSchnitzel sharing board: meat-focused, with sausage, pork belly and vegetable sides\nVegan burger, German potato pancakes and spinach-feta pierogies: official menu options, without independent taste reports in these discussions",
+        "tips": "The sharing board and schnitzel spätzle contain meat. For vegan pancakes, replace default sour cream with the offered vegan chipotle dip and skip salmon. Skip the vegan burger’s optional feta; pierogies and cheese dip contain dairy. This is in the Junction, outside downtown. Driving excludes traffic; preparation time is estimated. Confirm kitchen closing time.",
+        "skip_or_neutral": "Reports include a hard pretzel, chewy short rib and unsatisfactory burger doneness. Plant dishes are menu-verified, not independently tasted here.",
+        "vibe": "European-style neighbourhood pub with booths and a bar. The photograph is the restaurant’s official dining-room image."
+      },
+      "review_notes": {
+        "summary": "近期拼盘、碱水结有好评，也有出品分歧；独立旧帖推荐炸肉排。",
+        "must_try": "Pretzel 碱水结配蘸酱、Green Salad 绿叶沙拉：近期讨论具体喜欢\nSchnitzel 分享拼盘：荤食为主，含香肠、猪腹肉和蔬菜配菜\n纯素汉堡、德式土豆饼、菠菜 feta 饺子：官方菜单核实的选择，所引讨论没有针对这些菜的独立口味反馈",
+        "tips": "分享拼盘和炸肉排所配 spätzle 含肉。土豆饼若需纯素，将默认酸奶油换成菜单提供的纯素 chipotle 蘸酱，不加三文鱼；纯素汉堡不加可选 feta。饺子和奶酪蘸酱含乳制品。店在 Junction，属于 downtown 之外；车程不含堵车，备餐时间为估计，需确认厨房收餐时间。",
+        "skip_or_neutral": "有食客遇到过硬的碱水结、难嚼的牛小排或不满意汉堡熟度。纯素汉堡、土豆饼等仅核实菜单，未有独立试吃依据。",
+        "vibe": "有卡座和吧台的社区欧式酒馆；图片来自官网的店内实拍。"
+      },
+      "review_sources": [
+        {
+          "url": "https://www.reddit.com/r/FoodToronto/comments/1y66am1/the_alpine_sharing_board_for_two/",
+          "platform": "r/FoodToronto",
+          "published_at": "2026-11-26",
+          "summary": "Recent replies like the board, pretzels and salad; others report inconsistent food and burger doneness.",
+          "summary_zh": "近期反馈喜欢拼盘、碱水结和沙拉；另有出品稳定性、汉堡熟度的保留意见。"
+        },
+        {
+          "url": "https://www.reddit.com/r/askTO/comments/1p8l682/best_toronto_schnitzel/",
+          "platform": "r/askTO",
+          "summary": "An independent older firsthand reply specifically enjoys The Alpine’s schnitzel; used as historical support, not a current vegetable-dish tasting.",
+          "summary_zh": "另一篇旧讨论中，有食客具体喜欢 The Alpine 的炸肉排；仅作历史佐证，不当作近期素菜试吃。"
+        },
+        {
+          "url": "https://www.reddit.com/r/FoodToronto/comments/1sh1h5k/best_schnitzel/",
+          "platform": "r/FoodToronto",
+          "summary": "A separate older schnitzel discussion explicitly names The Alpine on Dundas in the Junction. It gives no detailed vegetable-dish tasting.",
+          "summary_zh": "第三篇旧炸肉排讨论明确指向 Junction、Dundas 的 The Alpine，没有具体素菜口味描述。"
+        }
+      ],
+      "last_verified_at": "2026-11-30"
     }
   ]
 }
