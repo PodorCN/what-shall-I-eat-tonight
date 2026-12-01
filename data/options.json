@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-01",
   "location": "Toronto, ON",
   "options": [
     {
@@ -13679,6 +13679,106 @@
         }
       ],
       "last_verified_at": "2026-11-30"
+    },
+    {
+      "id": "bellona-college",
+      "code": "224",
+      "name": "Bellona College",
+      "name_zh": "Bellona College 素食意大利餐厅",
+      "native_name": null,
+      "type": "restaurant",
+      "category": "meal",
+      "cuisine": "Italian",
+      "price": 2,
+      "time": "medium",
+      "format": [
+        "dine-in",
+        "takeout",
+        "delivery"
+      ],
+      "dietary": [
+        "vegetarian"
+      ],
+      "mood": [
+        "comfort",
+        "date-night",
+        "group"
+      ],
+      "weather_fit": [
+        "any"
+      ],
+      "signature_dish": "Eggplant Sliders; Bellona’s Calzone; Olivia potato-rosemary pizza",
+      "signature_dish_zh": "茄子小汉堡；豆腐蘑菇 Calzone 折叠披萨；Olivia 土豆迷迭香披萨",
+      "description": "Little Italy vegetarian Italian restaurant with eggplant sliders, tofu-mushroom calzone and vegan adaptations on request.",
+      "description_zh": "Little Italy 的素食意大利餐厅，有茄子小汉堡、豆腐蘑菇折叠披萨，多款可要求改成纯素。",
+      "address": "680 College Street, Toronto, ON M6G 1C1",
+      "hours_note": "Tue–Thu 5–10 PM; Fri 5–11 PM; Sat noon–11 PM; Sun noon–10 PM; closed Monday. Confirm holiday hours and which menu is available.",
+      "hours_note_zh": "周二至四 17:00–22:00；周五 17:00–23:00；周六 12:00–23:00；周日 12:00–22:00；周一休息。节假日营业时间及当日菜单请确认。",
+      "image_url": "assets/images/bellona-college.webp",
+      "image_source_url": "https://bellonakitchen.ca/wp-content/uploads/bellona-college-featured-image-2026.jpg",
+      "maps_url": "https://maps.google.com/?q=Bellona+College+680+College+Street+Toronto",
+      "source_url": "https://bellonakitchen.ca/bellona-college/",
+      "source_platform": "Reddit",
+      "curation_source": "reddit",
+      "area": "Downtown (Other)",
+      "travel_mode": "ttc",
+      "travel_time_min": 30,
+      "portion_size": "normal",
+      "food_profile": [
+        "more-veggie"
+      ],
+      "visit_count": 0,
+      "user_rating": null,
+      "unverified": [
+        "travel_time",
+        "prep_time"
+      ],
+      "highlights": [
+        "Vegetarian Italian dining in Little Italy, at the College branch",
+        "Eggplant sliders and tofu-mushroom calzone; request vegan versions"
+      ],
+      "highlights_zh": [
+        "Little Italy 的 College 分店，以素食意大利菜为主",
+        "茄子小汉堡、豆腐蘑菇折叠披萨，纯素需特别要求"
+      ],
+      "review_notes_en": {
+        "summary": "Older independent College meal reports support sliders and calzone. Recent recommendations give no dish details.",
+        "must_try": "Eggplant Sliders: $16, default Fior di Latte\nBellona’s Calzone: $22, mushroom-rice “meatballs”, tofu, peppers and mozzarella\nOlivia potato-rosemary pizza: $20; an older report describes a flatbread-like base",
+        "tips": "The current dinner menu marks all three vegan upon request; default versions contain dairy. Confirm cheese, dough, breading and dips if avoiding milk or eggs. Dinner-menu prices exclude tax and tip; Cantina availability and portions differ. TTC and preparation times are estimates.",
+        "skip_or_neutral": "One older reviewer found the apple fritter too sweet. Historical $27 prix fixe pricing and discontinued dishes are not current offers; recent consistency is unconfirmed.",
+        "vibe": "Little Italy dining room with leather banquettes and a bar. The photograph comes from the official College branch page."
+      },
+      "review_notes": {
+        "summary": "College 分店的独立旧用餐记录支持小汉堡和 Calzone；近期推荐没有具体菜品描述。",
+        "must_try": "Eggplant Sliders 茄子小汉堡：$16，默认含 Fior di Latte 奶酪\nBellona’s Calzone 折叠披萨：$22，蘑菇糙米素丸、豆腐、甜椒及 mozzarella\nOlivia 土豆迷迭香披萨：$20；旧帖认为饼底更接近 flatbread 薄饼",
+        "tips": "现行晚餐菜单把以上三款标为可按要求改纯素，默认版本含奶。若避乳或蛋，需确认奶酪、面团、裹粉及蘸酱。价格未含税、小费；Cantina 菜单供应及份量另有区别。TTC 与备餐时间均为估计。",
+        "skip_or_neutral": "一位旧帖食客觉得苹果炸饼偏甜。旧 $27 套餐及已撤下的菜不代表现行供应，近期出品稳定性尚缺具体反馈。",
+        "vibe": "Little Italy 的意大利餐厅，店内有皮革卡座和吧台；图片取自 College 分店官网实拍。"
+      },
+      "review_sources": [
+        {
+          "url": "https://www.reddit.com/r/FoodToronto/comments/1y9ve01/favourite_date_night_spots_for_dining_out_with_a/",
+          "platform": "r/FoodToronto",
+          "published_at": "2026-12-01",
+          "summary": "Recent vegan date-night discussion mentions Bellona without branch or dish details; discovery context only.",
+          "summary_zh": "近期纯素约会用餐讨论提到 Bellona，但没说明分店、菜品，仅作发现线索。"
+        },
+        {
+          "url": "https://www.reddit.com/r/FoodToronto/comments/1i05z6r/27_cantinabellonalicious_menu_at_bellona_college/",
+          "platform": "r/FoodToronto",
+          "published_at": "2025-01-13",
+          "summary": "College repeat-visit report likes sliders and crisp calzone; pizza is flatbread-like and the fritter too sweet. Prices are historical.",
+          "summary_zh": "College 分店复访旧帖喜欢小汉堡和酥脆 Calzone；披萨像薄饼，苹果炸饼偏甜。原帖价格属历史信息。"
+        },
+        {
+          "url": "https://www.reddit.com/r/VeganFoodPorn/comments/1j5506c/vegan_pizza_calzone/",
+          "platform": "r/VeganFoodPorn",
+          "published_at": "2025-03-06",
+          "summary": "Supplementary independent College meal report enjoys a veganized calzone and pizza. The old Zio Gabe pizza is not on the current dinner menu.",
+          "summary_zh": "补充的另一篇 College 分店用餐旧帖喜欢改成纯素的 Calzone 和披萨；当时的 Zio Gabe 不在现行晚餐菜单。"
+        }
+      ],
+      "last_verified_at": "2026-12-01"
     }
   ]
 }
