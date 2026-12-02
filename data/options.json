@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-02",
   "location": "Toronto, ON",
   "options": [
     {
@@ -13779,6 +13779,93 @@
         }
       ],
       "last_verified_at": "2026-12-01"
+    },
+    {
+      "id": "avelo-st-nicholas",
+      "code": "225",
+      "name": "Avelo Restaurant",
+      "name_zh": "Avelo 纯素品鉴餐厅",
+      "native_name": null,
+      "type": "restaurant",
+      "category": "meal",
+      "cuisine": "Other",
+      "price": 4,
+      "time": "long",
+      "format": [
+        "dine-in"
+      ],
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "mood": [
+        "date-night"
+      ],
+      "weather_fit": [
+        "any"
+      ],
+      "signature_dish": "Seasonal 5- or 8-course vegan tasting menu",
+      "signature_dish_zh": "5 道或 8 道季节纯素品鉴菜单",
+      "description": "Downtown vegan tasting menus in a heritage townhouse, featuring seasonal vegetables and changing dishes.",
+      "description_zh": "市中心老式联排房屋里的纯素品鉴餐厅，提供 5 道或 8 道餐，具体菜品每天变化。",
+      "address": "51 St Nicholas Street, Toronto, ON M4Y 1W6",
+      "hours_note": "Wed–Sun 5–11 PM; closed Mon–Tue. Seating windows 5–6:15 PM and 7:45–8:30 PM; 8 courses available only at the later seating. Reserve and confirm holiday hours.",
+      "hours_note_zh": "周三至周日 17:00–23:00；周一、二休息。入座时段 17:00–18:15、19:45–20:30；8 道餐仅限晚场。需预订并确认节假日营业时间。",
+      "image_url": "assets/images/avelo-st-nicholas.webp",
+      "image_source_url": "https://www.avelorestaurant.com/wp-content/uploads/2024/10/cropped-20241018_174148-scaled-1.jpg",
+      "maps_url": "https://maps.google.com/?q=Avelo+Restaurant+51+St+Nicholas+Street+Toronto",
+      "source_url": "https://www.avelorestaurant.com/avelo-restaurant/",
+      "source_platform": "Reddit",
+      "curation_source": "reddit",
+      "area": "Downtown (Yonge)",
+      "travel_mode": "walk",
+      "travel_time_min": 25,
+      "portion_size": "normal",
+      "food_profile": [
+        "more-veggie"
+      ],
+      "visit_count": 0,
+      "user_rating": null,
+      "unverified": [],
+      "highlights": [
+        "Vegan tasting menus in a heritage townhouse near Yonge and Wellesley",
+        "Five or eight seasonal courses; past diners describe beet salad and parsnip-wasabi tart"
+      ],
+      "highlights_zh": [
+        "Yonge 与 Wellesley 附近，老式联排房屋里的纯素品鉴餐厅",
+        "5 道或 8 道季节餐；旧用餐记录提到甜菜沙拉、防风根山葵小塔"
+      ],
+      "review_notes_en": {
+        "summary": "A recent diner recommends the tasting experience and shares a beet salad; an independent older report describes vegetable courses.",
+        "must_try": "Current offering: 5- or 8-course seasonal vegan tasting menu\nPast meal examples: beet salad; parsnip-wasabi tart and fermented Brussels-sprout pakora (April 2025)\nThese examples illustrate past meals; the restaurant changes dishes daily.",
+        "tips": "Five courses: $70 Wed/Thu/Sun, $85 Fri/Sat; eight: $115 or $135, respectively. Add 18% service charge and tax; wine is extra. The official FAQ excludes dairy, eggs and other animal products. Dietary accommodations need 48 hours notice; allium allergies cannot be accommodated. Book the downstairs restaurant for the tasting menu; upstairs Bar Avelo has a separate menu.",
+        "skip_or_neutral": "The older diner found the hummus’s black garlic and miso faint. Historical dishes are not guaranteed; allow time for several courses.",
+        "vibe": "Small heritage-townhouse dining room; the photograph is from the official restaurant page. Entrance stairs and an upstairs washroom limit accessibility."
+      },
+      "review_notes": {
+        "summary": "近期食客推荐品鉴体验并分享甜菜沙拉；另一篇独立旧帖具体记录了多道植物料理。",
+        "must_try": "现行选择：5 道或 8 道季节纯素品鉴菜单\n过去用餐例子：甜菜沙拉；防风根山葵小塔、发酵抱子甘蓝 pakora 炸饼（2025 年 4 月）\n以上是过去吃到的菜，餐厅每天换菜，不保证当天供应。",
+        "tips": "5 道餐：周三、四、日 $70，周五、六 $85；8 道餐分别 $115、$135，另加 18% 服务费和税，配酒另计。官网说明不使用乳、蛋及其他动物制品。饮食调整需提前 48 小时沟通，无法接待葱蒜类过敏。品鉴菜单在楼下餐厅，楼上 Bar Avelo 是另一套菜单。",
+        "skip_or_neutral": "旧帖食客觉得豌豆 hummus 中的黑蒜、味噌风味偏淡；历史菜品不保证重现，多道餐需留足用餐时间。",
+        "vibe": "小型老式联排房屋餐厅，图片来自官方餐厅页面的店内实拍。入口有台阶，洗手间在楼上，无障碍通行受限。"
+      },
+      "review_sources": [
+        {
+          "url": "https://www.reddit.com/r/FoodToronto/comments/1y9ve01/favourite_date_night_spots_for_dining_out_with_a/",
+          "platform": "r/FoodToronto",
+          "published_at": "2026-12-01",
+          "summary": "A firsthand reply recommends Avelo’s tasting menu and shows a beet salad from a past visit; it does not establish today’s dishes.",
+          "summary_zh": "亲历回复推荐 Avelo 品鉴菜单，并分享上次吃到的甜菜沙拉；不能据此确认当天菜品。"
+        },
+        {
+          "url": "https://www.reddit.com/r/FoodToronto/comments/1k7q86p/avelo_tasting_menu_202504/",
+          "platform": "r/FoodToronto",
+          "published_at": "2025-04-25",
+          "summary": "Independent older meal report favours a parsnip-wasabi tart, describes fermented Brussels-sprout pakora and finds the hummus’s garlic/miso subtle. Historical menu only.",
+          "summary_zh": "另一篇独立旧用餐帖喜欢防风根山葵小塔，描述发酵抱子甘蓝炸饼，并觉得 hummus 的蒜、味噌味不明显；仅为历史菜单。"
+        }
+      ],
+      "last_verified_at": "2026-12-02"
     }
   ]
 }
